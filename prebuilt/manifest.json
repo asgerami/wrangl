@@ -22,7 +22,7 @@
       "name": "GitHub",
       "spec": "https://raw.githubusercontent.com/github/rest-api-description/main/descriptions/api.github.com/api.github.com.json",
       "auth": "bearer",
-      "tools": 1254,
+      "tools": 1280,
       "note": "Full GitHub REST API. Needs a personal access token."
     },
     {
@@ -38,7 +38,7 @@
       "name": "OpenAI",
       "spec": "https://raw.githubusercontent.com/openai/openai-openapi/master/openapi.yaml",
       "auth": "bearer",
-      "tools": 376,
+      "tools": 388,
       "note": "OpenAI platform API. Needs an API key."
     },
     {

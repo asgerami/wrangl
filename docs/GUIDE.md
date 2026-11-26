@@ -203,7 +203,7 @@ Restart the client and the API's endpoints appear as callable tools.
 ## Discovery mode for large APIs
 
 One tool per endpoint works for small APIs, but it doesn't scale: GitHub's spec
-is 1,254 endpoints, and every tool definition an agent can see costs context
+is 1,280 endpoints, and every tool definition an agent can see costs context
 and makes the right one harder to pick. `--discovery` exposes three tools
 instead, whatever the API's size:
 
@@ -220,7 +220,7 @@ instead, whatever the API's size:
   confirmation, bound to the endpoint being called and its exact arguments.
 
 ```bash
-wrangl add github --discovery                  # 3 tools over 1,254 endpoints
+wrangl add github --discovery                  # 3 tools over 1,280 endpoints
 wrangl generate --spec api.yaml --discovery
 ```
 
