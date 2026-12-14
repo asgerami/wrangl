@@ -6,6 +6,7 @@
   <a href="https://www.npmjs.com/package/@asgerami/wrangl"><img src="https://img.shields.io/npm/v/@asgerami/wrangl" alt="npm version" /></a>
   <a href="https://github.com/asgerami/wrangl/actions/workflows/ci.yml"><img src="https://github.com/asgerami/wrangl/actions/workflows/ci.yml/badge.svg" alt="CI status" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/npm/l/@asgerami/wrangl" alt="MIT license" /></a>
+  <a href="https://mcpservers.org/servers/asgerami/wrangl"><img src="https://mcpservers.org/badge.svg" alt="Listed on mcpservers.org" /></a>
 </p>
 
 <p align="center">
